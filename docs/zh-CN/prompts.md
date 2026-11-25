@@ -2,18 +2,18 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 27 条 Qwen 4 Max 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Qwen 4 Max 一键 **复刻**。第一次写 Qwen 4 Max 提示词？先看 [提示词写法](prompt-guide.md)。
+共 31 条 Qwen 4 Max 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Qwen 4 Max 一键 **复刻**。第一次写 Qwen 4 Max 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者描述的是任务而不是完整提示词，有的把全文放在回复里，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
-- [3D 场景](#3d-scene) (6)
+- [3D 场景](#3d-scene) (8)
 - [动效](#motion-graphics) (2)
 - [游戏](#game) (2)
 - [产品界面](#ui-demo) (1)
 - [粒子与形状](#particles) (1)
 - [文字动效](#kinetic-type) (1)
 - [讲解](#explainer) (1)
-- [测试对比](#comparison) (13)
+- [测试对比](#comparison) (15)
 
 <a id="3d-scene"></a>
 
@@ -27,28 +27,6 @@
 Qwen4 Max Preview 
 
 "Make Qwen 4 Build An Insane 3D Animated Website In A Single HTML File."
-```
-
-### 深秋时节的枫树与白桦树林
-
-[@ItsmeAjayKV](https://x.com/ItsmeAjayKV/status/2120448740012265621) · 1:36 · [观看](https://www.sandbase.ai/lab/media/x/qwen4-max/2120448740012265621/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/qwen4-max/2120448740012265621?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-qwen4-max&utm_content=prompt-index)
-
-```text
-Qwen4-max-preview is great on one-shots🔥
-
-Another one-shot result and Qwen4-max-preview again impressed me.
-
-I asked it to make a maple and birch forest at peak autumn, with trees and some nice animation, goal is to build a forest that has life to it. 
-
-Without using any external assets, all in code, no tool calls, no harness, single api call with high thinking effort. 
-
-I have done the same with other models, deepseek-v4.1-flash produced the best result, until now, we have a new winner.
-
-Qwen absolutely went crazy and added so many extra features, extra sound, all the controls, everything towards making this feel more whole. Nothing wasted.
-
-And this entire thing only needed 83,173 tokens.
-
-This is lower than what DeepSeek-v4.1-flash-1017 required.
 ```
 
 ### Blender程序化拉面摊微缩场景
@@ -127,6 +105,99 @@ What do you think?
 每一轮花 2 块钱左右，很稳，一点都不烧心，Qwen团队这波是真的很站在企业落地的视角去训练模型了
 
 这才是AI智能长程任务真正能落地的前提：模型要扛得住，账单也要扛得住。。这一波Qwen4-Max上线，后面谁真的能在企业落地，我觉得Qwen必有一席之地了
+```
+
+### 使用Three.js构建的香港交互式三维场景
+
+[@pmitu](https://x.com/pmitu/status/2123943459426095404) · [观看](https://www.sandbase.ai/lab/media/x/qwen4-max/2123943459426095404/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/qwen4-max/2123943459426095404?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-qwen4-max&utm_content=prompt-index)
+
+```text
+you won't build an outstanding product with an outdated AI
+
+i challenged Qwen4-Max to build an interactive 3D version of Hong Kong from a single prompt.
+
+no downloaded 3D models. no premade textures. just code.
+
+i asked it to:
+
+> recreate Victoria Harbour with Hong Kong's skyline
+> add recognizable landmarks like the Bank of China Tower and Star Ferry
+> generate skyscrapers with illuminated windows
+> include moving cars, ferries, and waterfront roads
+> add a drone-style camera to explore the city
+> build a slider that transitions the scene from sunset to 3 AM
+
+it generated the project using Three.js, with the code and interactive result shown in the demo.
+
+and the result? a navigable 3D city with animated traffic, glowing buildings, and changing nighttime lighting.
+
+what makes Qwen4-Max stad out:
+
+🚀 1M-token context window
+🚀 multimodal understanding for more complex workflows
+🚀 2.4T total parameters powering advanced coding and reasoning
+
+this is the kind of workflow that makes AI-assisted development exciting:
+
+describe what you want → generate a working experience → iterate from there
+
+try Qwen4-Max with Alibaba Cloud Token Plan, starting from $3/month: https://click.alibabacloud.com/m/20000004857/
+```
+
+### 通过文本提示词生成的交互式3D场景与游戏
+
+[@SKYEVAL_AI](https://x.com/SKYEVAL_AI/status/2125139468386796006) · [观看](https://www.sandbase.ai/lab/media/x/qwen4-max/2125139468386796006/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/qwen4-max/2125139468386796006?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-qwen4-max&utm_content=prompt-index)
+
+```text
+We stress-tested Qwen4-Max across 5 domains with 6 tasks.
+
+It didn’t just write code : it built playable games, navigable 3D worlds, and a full cinematic trailer from text prompts.
+
+Here’s what it generated from scratch:
+
+1. Interactive 3D diorama you can explore
+
+2. Playable game: Fox Snowboard Rush
+
+3. Physics-based 3D coastal ride
+
+4. Sci-fi cinematic trailer
+
+5. Financial decision tool
+
+6. Full concert tour scheduling UI
+
+From text → code → fully interactive experiences. The jump is real.
+
+Full video below and exact prompts in the first reply 👇
+Which of these do you think AI will fully master next?
+#Qwen #Qwen4Max #AI #TechBenchmark #GenerativeAI
+```
+
+### 直流电动机交互式3D剖面图演示
+
+[@analogalok](https://x.com/analogalok/status/2125163322274394597) · [观看](https://www.sandbase.ai/lab/media/x/qwen4-max/2125163322274394597/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/qwen4-max/2125163322274394597?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-qwen4-max&utm_content=prompt-index)
+
+```text
+HungerG with Qoder first test! 
+
+Asked it for an interactive 3D cutaway of a DC electric motor in a single HTML file (Three.js).
+
+What worked:
+- clean UI, live telemetry, camera presets, and controls right out of the box
+- Working armature, commutator, brushes, sparks, and toggleable overlays
+
+Where it tripped up:
+Physics on the magnetic field lines is off and the force direction vector for the coil is completely messed up.
+
+small flash model vibes. free deepseek v4.1 flash (the older version) with opencode did a better job not sure if its the harness or the model will have to test more.
+
+Prompt: 
+Create a very realistic animation of how an electric motor works showing everything clearly even the magnetic field, electrons etc. Single HTML file. Use any libs via CDN.
+
+have dropped older results with deepseek v4.1 flash, big pickle, qwen 4 max, qwen 3.8 max and gemini 4 hydrogen tests i the replies for comparison.
+
+if you have tested this model, drop your results below.
 ```
 
 <a id="motion-graphics"></a>
@@ -248,7 +319,7 @@ Qwen4-Max-Preview 今天在 Qoder 首发预览，属实太能加戏了！
 
 ### Three.js 交互式 3D AI 智能体原理解释器
 
-[@dani_avila7](https://x.com/dani_avila7/status/2122734346427650183) · 0:40 · [观看](https://www.sandbase.ai/lab/media/x/qwen4-max/2122734346427650183/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/qwen4-max/2122734346427650183?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-qwen4-max&utm_content=prompt-index)
+[@dani_avila7](https://x.com/dani_avila7/status/2122734346427650183) · [观看](https://www.sandbase.ai/lab/media/x/qwen4-max/2122734346427650183/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/qwen4-max/2122734346427650183?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-qwen4-max&utm_content=prompt-index)
 
 ```text
 I decided to try Qwen4-max, and here are my results
@@ -275,7 +346,7 @@ Some notes from using it:
 
 - The scene came out a bit dark and it runs at about 45 fps, not 60, I haven't asked it to fix that yet
 
-Try Qwen4-Max with Alibaba Cloud Token Plan, starting from $3/month:
+Try Qwen4-Max with Alibaba Cloud Token Plan, starting from $3/month: http://click.alibabacloud.com/m/20000004845/
 ```
 
 <a id="comparison"></a>
@@ -453,7 +524,7 @@ Is Qwen 4 Max overhyped? 👀
 
 ### Claude 与 Qwen 骑车章鱼杂耍生成对比
 
-[@joseph_mugen](https://x.com/joseph_mugen/status/2122692657029771341) · 0:16 · [观看](https://www.sandbase.ai/lab/media/x/qwen4-max/2122692657029771341/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/qwen4-max/2122692657029771341?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-qwen4-max&utm_content=prompt-index)
+[@joseph_mugen](https://x.com/joseph_mugen/status/2122692657029771341) · [观看](https://www.sandbase.ai/lab/media/x/qwen4-max/2122692657029771341/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/qwen4-max/2122692657029771341?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-qwen4-max&utm_content=prompt-index)
 
 ```text
 Claude Opus 5.5 and Qwen4-Max got the same prompt: an octopus on a bike juggling 8 balls
@@ -467,7 +538,7 @@ is Qwen4-Max overhyped?
 
 ### 多模型生成霸王龙骑独轮车杂耍动画对比
 
-[@RezAIT00](https://x.com/RezAIT00/status/2122694324332765681) · 0:18 · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2122694324332765681/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/qwen4-max/2122694324332765681?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-qwen4-max&utm_content=prompt-index)
+[@RezAIT00](https://x.com/RezAIT00/status/2122694324332765681) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2122694324332765681/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/qwen4-max/2122694324332765681?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-qwen4-max&utm_content=prompt-index)
 
 ```text
 Fable 5.2 vs Gemini 4 Hydrogen vs Qwen 4 Max, and one wild card  
@@ -481,7 +552,7 @@ Try and guess which one is which. Bonus points if you figure out the wild card m
 
 ### 四款模型生成蒸汽火车穿越高架桥对比
 
-[@m1lo_exe](https://x.com/m1lo_exe/status/2122762084597350430) · 0:25 · [观看](https://www.sandbase.ai/lab/media/x/qwen4-max/2122762084597350430/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/qwen4-max/2122762084597350430?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-qwen4-max&utm_content=prompt-index)
+[@m1lo_exe](https://x.com/m1lo_exe/status/2122762084597350430) · [观看](https://www.sandbase.ai/lab/media/x/qwen4-max/2122762084597350430/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/qwen4-max/2122762084597350430?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-qwen4-max&utm_content=prompt-index)
 
 ```text
 One of these steam trains cost $214. one cost $9.87.
@@ -496,4 +567,59 @@ same prompt, 4 models: a steam train crossing a stone viaduct over an autumn val
 the cheapest one took the longest.
 
 which one would you ship?
+```
+
+### 电动机工作原理动画模型对比
+
+[@isagi1000x](https://x.com/isagi1000x/status/2123166994426220812) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2123166994426220812/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/qwen4-max/2123166994426220812?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-qwen4-max&utm_content=prompt-index)
+
+```text
+Qwen 4 Max vs Qwen 3.8 Max vs Gemini 4 Hydrogen. 
+
+I gave all three models the exact same prompt:
+
+Prompt:
+"Create a very realistic animation showing how an electric motor works. Clearly visualize everything, including magnetic fields, electrons, and the internal components. Deliver it as a single HTML file using any libraries via CDN."
+
+Here's how they compared:
+
+ Gemini 4 Hydrogen — Best Overall
+
+It delivered the strongest combination of 3D realism and visual clarity. A properly curved horseshoe magnet, detailed commutator, and phase-by-phase physics explanations, all without overwhelming the scene with visual clutter.
+
+ Qwen 4 Max — Best Interactive Dashboard
+
+It went all out on the lab experience, adding a physical DC battery, live waveform graph, and friction controls. However, the glowing overlays made the center of the animation feel a little crowded.
+
+ Qwen 3.8 Max — Best Learning Companion
+
+It had the simplest 3D environment, but made up for it with a helpful synchronized 2D schematic that made understanding the motor's operation easier.
+
+My verdict:
+
+- Best 3D realism and clarity: Gemini 4 Hydrogen.
+- Richest interactive experience: Qwen 4 Max.
+- Best supporting educational view: Qwen 3.8 Max.
+
+Three models. One prompt. Three very different approaches to explaining the same physics.
+
+Which result would you pick?
+```
+
+### 骑自行车的鹈鹕 SVG 矢量图模型对比
+
+[@RezAIT00](https://x.com/RezAIT00/status/2124197092289921408) · [观看](https://www.sandbase.ai/lab/media/x/qwen4-max/2124197092289921408/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/qwen4-max/2124197092289921408?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-qwen4-max&utm_content=prompt-index)
+
+```text
+Inkling 2 mini vs Qwen 4 max vs Deepseek v4.1 flash 
+
+Prompt: create a pelican riding a bicycle in svg 
+
+Inkling 2 Mini, 30 min, free ran on my gpu
+Qwen 4 Max, 45 min, $1.58
+DeepSeek V4.1 Flash, 33 min, $0.28
+
+Inkling impressed me so much. Which model do you think did which? 
+
+I’ll reveal the answers in ~3 hours
 ```
