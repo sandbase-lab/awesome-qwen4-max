@@ -2315,5 +2315,59 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2125812284538966210/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2125812284538966210"
+ },
+ {
+  "id": "2125934449426641122",
+  "title": "Website and Blender scene comparison",
+  "title_zh": "网站与Blender场景对比展示",
+  "category": "comparison",
+  "author": {
+   "handle": "SimonHoiberg",
+   "name": "Simon Høiberg"
+  },
+  "postUrl": "https://x.com/SimonHoiberg/status/2125934449426641122",
+  "createdAt": "2026-11-26T12:47:25.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/qwen4-max/2125934449426641122/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2125934449426641122/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2125934449426641122"
+ },
+ {
+  "id": "2125975562627715301",
+  "title": "Benchmark comparison between model versions in 3D",
+  "title_zh": "模型不同版本在3D渲染中的对比评测",
+  "category": "comparison",
+  "author": {
+   "handle": "VRAMCalculator",
+   "name": "VRAMCalculator"
+  },
+  "postUrl": "https://x.com/VRAMCalculator/status/2125975562627715301",
+  "createdAt": "2026-11-26T15:30:47.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/qwen4-max/2125975562627715301/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2125975562627715301/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2125975562627715301"
+ },
+ {
+  "id": "2126032921740157309",
+  "title": "Automated fixes on an emulator issue tracker",
+  "title_zh": "模拟器问题跟踪的自动代码修复演示",
+  "category": "ui-demo",
+  "author": {
+   "handle": "TarasOnChain",
+   "name": "Taras | OnChain"
+  },
+  "postUrl": "https://x.com/TarasOnChain/status/2126032921740157309",
+  "createdAt": "2026-11-26T19:18:42.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/qwen4-max/2126032921740157309/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2124830967277711432/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2126032921740157309"
  }
 ]
