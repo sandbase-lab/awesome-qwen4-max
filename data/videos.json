@@ -2297,5 +2297,23 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2125163322274394597/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2125163322274394597"
+ },
+ {
+  "id": "2125812284538966210",
+  "title": "Comparing three AI models generating 3D racing games",
+  "title_zh": "对比三个AI模型生成的3D赛车游戏",
+  "category": "comparison",
+  "author": {
+   "handle": "YxzRainy",
+   "name": "兴雨"
+  },
+  "postUrl": "https://x.com/YxzRainy/status/2125812284538966210",
+  "createdAt": "2026-11-26T04:41:58.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/qwen4-max/2125812284538966210/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2125812284538966210/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2125812284538966210"
  }
 ]
