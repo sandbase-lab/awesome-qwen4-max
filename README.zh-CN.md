@@ -2,13 +2,13 @@
 
 [English](README.md) · 简体中文
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Videos](https://img.shields.io/badge/videos-130-blue)](#contents) [![Prompts](https://img.shields.io/badge/prompts-31-green)](docs/zh-CN/prompts.md) [![Sync](https://github.com/sandbase-lab/awesome-qwen4-max/actions/workflows/sync.yml/badge.svg)](https://github.com/sandbase-lab/awesome-qwen4-max/actions/workflows/sync.yml) [![Run on SandBase](https://img.shields.io/badge/run%20on-SandBase-black)](https://www.sandbase.ai/model/alibaba/qwen4-max?utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Videos](https://img.shields.io/badge/videos-132-blue)](#contents) [![Prompts](https://img.shields.io/badge/prompts-31-green)](docs/zh-CN/prompts.md) [![Sync](https://github.com/sandbase-lab/awesome-qwen4-max/actions/workflows/sync.yml/badge.svg)](https://github.com/sandbase-lab/awesome-qwen4-max/actions/workflows/sync.yml) [![Run on SandBase](https://img.shields.io/badge/run%20on-SandBase-black)](https://www.sandbase.ai/model/alibaba/qwen4-max?utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max)
 
 [![Awesome Qwen 4 Max：视频、提示词、教程和模型对比](assets/banner.png)](https://www.sandbase.ai/lab/ai-videos/qwen4-max?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=banner)
 
 精选 **Qwen 4 Max 案例**合集：用 Qwen4-Max（阿里巴巴的 Qwen 4 Max 模型，11 月 11 日公布，创作者在预览版上测试）做出的视频、提示词和演示。包括 Three.js 与 WebGL 3D 场景、SVG 与 Canvas 动画、动效、产品界面和可在浏览器里玩的游戏，大多是模型根据提示词写成的单文件网页，均注明作者并链接原帖。
 
-共 **130 条视频**，来自 **97 位创作者** · **31 条**附作者提示词 · 每天从 [SandBase Lab](https://www.sandbase.ai/lab/ai-videos/qwen4-max?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=stats) 同步
+共 **132 条视频**，来自 **99 位创作者** · **31 条**附作者提示词 · 每天从 [SandBase Lab](https://www.sandbase.ai/lab/ai-videos/qwen4-max?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=stats) 同步
 
 ## 从这里开始
 
@@ -29,8 +29,9 @@
 - [3D 场景](#3d-scene) (37)
 - [动效](#motion-graphics) (15)
 - [游戏](#game) (13)
-- [产品界面](#ui-demo) (5)
+- [产品界面](#ui-demo) (6)
 - [粒子与形状](#particles) (1)
+- [图表图解](#data-viz) (1)
 - [文字动效](#kinetic-type) (1)
 - [讲解](#explainer) (5)
 - [测试对比](#comparison) (53)
@@ -47,7 +48,7 @@
 <table>
 <tr><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/qwen4-max/2121996471830818966/video.mp4"><img src="previews/2121996471830818966.webp" alt="一个在太空中旋转的3D地球" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/qwen4-max/2121996471830818966?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=card"><b>一个在太空中旋转的3D地球</b></a><br><sub><a href="https://x.com/iamfakhrealam/status/2121996471830818966">@iamfakhrealam</a> · 0:17</sub></td><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/qwen4-max/2122988988587987059/video.mp4"><img src="previews/2122988988587987059.webp" alt="可玩的3D物理引擎小游戏" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/qwen4-max/2122988988587987059?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=card"><b>可玩的3D物理引擎小游戏</b></a><br><sub><a href="https://x.com/mhdfaran/status/2122988988587987059">@mhdfaran</a> · 1:06</sub></td><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/qwen4-max/2123698052406129043/video.mp4"><img src="previews/2123698052406129043.webp" alt="自动化多任务分析与生成的数据看板演示" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/qwen4-max/2123698052406129043?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=card"><b>自动化多任务分析与生成的数据看板演示</b></a><br><sub><a href="https://x.com/Damn_coder/status/2123698052406129043">@Damn_coder</a></sub></td></tr>
 <tr><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/qwen4-max/2122726713314672711/video.mp4"><img src="previews/2122726713314672711.webp" alt="使用 Qwen4-Max 构建的完整游戏" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/qwen4-max/2122726713314672711?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=card"><b>使用 Qwen4-Max 构建的完整游戏</b></a><br><sub><a href="https://x.com/Ricardo_Momo1/status/2122726713314672711">@Ricardo_Momo1</a></sub></td><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/qwen4-max/2122726818335871041/video.mp4"><img src="previews/2122726818335871041.webp" alt="具真实物理效果的软糖蠕虫模拟" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/qwen4-max/2122726818335871041?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=card"><b>具真实物理效果的软糖蠕虫模拟</b></a><br><sub><a href="https://x.com/semichenkko/status/2122726818335871041">@semichenkko</a> · 0:14 · <a href="https://www.sandbase.ai/lab/ai-videos/qwen4-max/2122726818335871041?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=card">提示词</a></sub></td><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/qwen4-max/2122153465925308590/video.mp4"><img src="previews/2122153465925308590.webp" alt="芯片基准测试循环迭代渲染展示" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/qwen4-max/2122153465925308590?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=card"><b>芯片基准测试循环迭代渲染展示</b></a><br><sub><a href="https://x.com/SPAC89/status/2122153465925308590">@SPAC89</a> · 0:25</sub></td></tr>
-<tr><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/qwen4-max/2123049287148011648/video.mp4"><img src="previews/2123049287148011648.webp" alt="电动机的3D爆炸图交互展示" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/qwen4-max/2123049287148011648?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=card"><b>电动机的3D爆炸图交互展示</b></a><br><sub><a href="https://x.com/Ubermenscchh/status/2123049287148011648">@Ubermenscchh</a></sub></td><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/qwen4-max/2124544729324859485/video.mp4"><img src="previews/2124544729324859485.webp" alt="PS5模拟器代码库的自主漏洞修复" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/qwen4-max/2124544729324859485?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=card"><b>PS5模拟器代码库的自主漏洞修复</b></a><br><sub><a href="https://x.com/merccante/status/2124544729324859485">@merccante</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/qwen4-max/2123049287148011648/video.mp4"><img src="previews/2123049287148011648.webp" alt="电动机的3D爆炸图交互展示" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/qwen4-max/2123049287148011648?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=card"><b>电动机的3D爆炸图交互展示</b></a><br><sub><a href="https://x.com/Ubermenscchh/status/2123049287148011648">@Ubermenscchh</a></sub></td><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/qwen4-max/2126090016141226146/video.mp4"><img src="previews/2126090016141226146.webp" alt="构建单HTML文件的待办事项应用" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/qwen4-max/2126090016141226146?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=card"><b>构建单HTML文件的待办事项应用</b></a><br><sub><a href="https://x.com/DataChaz/status/2126090016141226146">@DataChaz</a></sub></td></tr>
 </table>
 
 <a id="3d-scene"></a>
@@ -124,7 +125,7 @@
 
 <table>
 <tr><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/qwen4-max/2122164935761260584/video.mp4"><img src="previews/2122164935761260584.webp" alt="包含3D元素的可演奏小提琴网页应用" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/qwen4-max/2122164935761260584?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=card"><b>包含3D元素的可演奏小提琴网页应用</b></a><br><sub><a href="https://x.com/he1000se/status/2122164935761260584">@he1000se</a> · 0:28 · <a href="https://www.sandbase.ai/lab/ai-videos/qwen4-max/2122164935761260584?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=card">提示词</a></sub></td><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/qwen4-max/2122685709526106233/video.mp4"><img src="previews/2122685709526106233.webp" alt="Qwen4-Max 制造与法务多步骤工作流测试" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/qwen4-max/2122685709526106233?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=card"><b>Qwen4-Max 制造与法务多步骤工作流测试</b></a><br><sub><a href="https://x.com/nrqa__/status/2122685709526106233">@nrqa__</a></sub></td><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/qwen4-max/2123029557926330588/video.mp4"><img src="previews/2123029557926330588.webp" alt="带多层视差效果的创意HTML网站" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/qwen4-max/2123029557926330588?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=card"><b>带多层视差效果的创意HTML网站</b></a><br><sub><a href="https://x.com/samuraipreneur/status/2123029557926330588">@samuraipreneur</a></sub></td></tr>
-<tr><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/qwen4-max/2123698052406129043/video.mp4"><img src="previews/2123698052406129043.webp" alt="自动化多任务分析与生成的数据看板演示" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/qwen4-max/2123698052406129043?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=card"><b>自动化多任务分析与生成的数据看板演示</b></a><br><sub><a href="https://x.com/Damn_coder/status/2123698052406129043">@Damn_coder</a></sub></td><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/qwen4-max/2126032921740157309/video.mp4"><img src="previews/2126032921740157309.webp" alt="模拟器问题跟踪的自动代码修复演示" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/qwen4-max/2126032921740157309?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=card"><b>模拟器问题跟踪的自动代码修复演示</b></a><br><sub><a href="https://x.com/TarasOnChain/status/2126032921740157309">@TarasOnChain</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/qwen4-max/2123698052406129043/video.mp4"><img src="previews/2123698052406129043.webp" alt="自动化多任务分析与生成的数据看板演示" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/qwen4-max/2123698052406129043?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=card"><b>自动化多任务分析与生成的数据看板演示</b></a><br><sub><a href="https://x.com/Damn_coder/status/2123698052406129043">@Damn_coder</a></sub></td><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/qwen4-max/2126032921740157309/video.mp4"><img src="previews/2126032921740157309.webp" alt="模拟器问题跟踪的自动代码修复演示" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/qwen4-max/2126032921740157309?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=card"><b>模拟器问题跟踪的自动代码修复演示</b></a><br><sub><a href="https://x.com/TarasOnChain/status/2126032921740157309">@TarasOnChain</a></sub></td><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/qwen4-max/2126090016141226146/video.mp4"><img src="previews/2126090016141226146.webp" alt="构建单HTML文件的待办事项应用" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/qwen4-max/2126090016141226146?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=card"><b>构建单HTML文件的待办事项应用</b></a><br><sub><a href="https://x.com/DataChaz/status/2126090016141226146">@DataChaz</a></sub></td></tr>
 </table>
 
 <a id="particles"></a>
@@ -133,6 +134,14 @@
 
 <table>
 <tr><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/qwen4-max/2122726818335871041/video.mp4"><img src="previews/2122726818335871041.webp" alt="具真实物理效果的软糖蠕虫模拟" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/qwen4-max/2122726818335871041?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=card"><b>具真实物理效果的软糖蠕虫模拟</b></a><br><sub><a href="https://x.com/semichenkko/status/2122726818335871041">@semichenkko</a> · 0:14 · <a href="https://www.sandbase.ai/lab/ai-videos/qwen4-max/2122726818335871041?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=card">提示词</a></sub></td></tr>
+</table>
+
+<a id="data-viz"></a>
+
+## 图表图解
+
+<table>
+<tr><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/qwen4-max/2125982905847701761/video.mp4"><img src="previews/2125982905847701761.webp" alt="新加坡地铁站旅行商问题可视化" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/qwen4-max/2125982905847701761?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=card"><b>新加坡地铁站旅行商问题可视化</b></a><br><sub><a href="https://x.com/jensenloke/status/2125982905847701761">@jensenloke</a></sub></td></tr>
 </table>
 
 <a id="kinetic-type"></a>
@@ -185,7 +194,7 @@
 
 </details>
 
-**[在 SandBase Lab 查看全部 130 条 →](https://www.sandbase.ai/lab/ai-videos/qwen4-max?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=section)**
+**[在 SandBase Lab 查看全部 132 条 →](https://www.sandbase.ai/lab/ai-videos/qwen4-max?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-qwen4-max&utm_content=section)**
 
 <a id="recreate"></a>
 

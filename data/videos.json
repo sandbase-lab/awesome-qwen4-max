@@ -2202,7 +2202,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/qwen4-max/2124544729324859485/video.mp4",
   "promptShared": false,
-  "featured": 7,
+  "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2124544729324859485/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2124544729324859485"
  },
@@ -2353,6 +2353,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2125975562627715301"
  },
  {
+  "id": "2125982905847701761",
+  "title": "Visualizing the traveling salesman problem on Singapore MRT",
+  "title_zh": "新加坡地铁站旅行商问题可视化",
+  "category": "data-viz",
+  "author": {
+   "handle": "jensenloke",
+   "name": "JΞNSΞN"
+  },
+  "postUrl": "https://x.com/jensenloke/status/2125982905847701761",
+  "createdAt": "2026-11-26T15:59:58.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/qwen4-max/2125982905847701761/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2125982905847701761/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2125982905847701761"
+ },
+ {
   "id": "2126032921740157309",
   "title": "Automated fixes on an emulator issue tracker",
   "title_zh": "模拟器问题跟踪的自动代码修复演示",
@@ -2369,5 +2387,23 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2124830967277711432/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2126032921740157309"
+ },
+ {
+  "id": "2126090016141226146",
+  "title": "Building a single HTML todo app",
+  "title_zh": "构建单HTML文件的待办事项应用",
+  "category": "ui-demo",
+  "author": {
+   "handle": "DataChaz",
+   "name": "Charly Wargnier"
+  },
+  "postUrl": "https://x.com/DataChaz/status/2126090016141226146",
+  "createdAt": "2026-11-26T23:05:35.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/qwen4-max/2126090016141226146/video.mp4",
+  "promptShared": false,
+  "featured": 7,
+  "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2126090016141226146/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2126090016141226146"
  }
 ]
