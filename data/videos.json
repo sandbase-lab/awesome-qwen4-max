@@ -2299,6 +2299,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2125163322274394597"
  },
  {
+  "id": "2125775952898572756",
+  "title": "A full voxel recreation of Hyrule Castle in a game environment",
+  "title_zh": "Qwen 4 Max 构建的完整体素版海拉鲁城堡游戏环境",
+  "category": "game",
+  "author": {
+   "handle": "markgadala",
+   "name": "Mark Gadala-Maria"
+  },
+  "postUrl": "https://x.com/markgadala/status/2125775952898572756",
+  "createdAt": "2026-11-26T02:17:36.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/qwen4-max/2125775952898572756/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2125775952898572756/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2125775952898572756"
+ },
+ {
   "id": "2125812284538966210",
   "title": "Comparing three AI models generating 3D racing games",
   "title_zh": "对比三个AI模型生成的3D赛车游戏",
@@ -2405,5 +2423,23 @@
   "featured": 7,
   "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2126090016141226146/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2126090016141226146"
+ },
+ {
+  "id": "2126235571962179620",
+  "title": "A comparison of three Chinese models building a 3D racing game",
+  "title_zh": "对比三款中文模型一键生成3D赛车游戏",
+  "category": "comparison",
+  "author": {
+   "handle": "Tiee777",
+   "name": "Tiee"
+  },
+  "postUrl": "https://x.com/Tiee777/status/2126235571962179620",
+  "createdAt": "2026-11-27T08:43:58.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/qwen4-max/2126235571962179620/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2126235571962179620/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2126235571962179620"
  }
 ]
