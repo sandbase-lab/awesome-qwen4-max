@@ -2,7 +2,7 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-31 Qwen 4 Max videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Qwen 4 Max on SandBase Lab. New to prompting Qwen 4 Max? Start with the [prompt guide](prompt-guide.md).
+32 Qwen 4 Max videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Qwen 4 Max on SandBase Lab. New to prompting Qwen 4 Max? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt, and some put the full text in a reply: open the post on X to read the thread. Posts keep the creator's language.
 
@@ -13,7 +13,7 @@ Each entry quotes the creator's post as published on X, where the prompt is shar
 - [Particles & shapes](#particles) (1)
 - [Kinetic type](#kinetic-type) (1)
 - [Explainers](#explainer) (1)
-- [Tests & comparisons](#comparison) (15)
+- [Tests & comparisons](#comparison) (16)
 
 <a id="3d-scene"></a>
 
@@ -622,4 +622,20 @@ DeepSeek V4.1 Flash, 33 min, $0.28
 Inkling impressed me so much. Which model do you think did which? 
 
 I’ll reveal the answers in ~3 hours
+```
+
+### Pelican riding a bicycle SVG animation comparison
+
+[@xueyu1125](https://x.com/xueyu1125/status/2127311672989667473) · [Watch](https://www.sandbase.ai/lab/media/x/qwen4-max/2127311672989667473/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/qwen4-max/2127311672989667473?utm_source=github&utm_medium=docs&utm_campaign=awesome-qwen4-max&utm_content=prompt-index)
+
+```text
+Qoder上的命名模型 HungerG 浮出水面，原来是阶跃星辰（StepFun）的新模型
+
+是时候带大家重温下我的实测结果了，对比了HungerG 和 Qwen4 Max
+
+这个模型大概率是StepFun的一个Flash模型，速度很快，但是综合能力不尽如人意
+
+Prompt：生成一个svg动画：鹈鹕骑自行车，用H5给我展示下
+
+对比测试见视频👇
 ```

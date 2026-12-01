@@ -2441,5 +2441,96 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2126235571962179620/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2126235571962179620"
+ },
+ {
+  "id": "2126860853840626037",
+  "title": "Comparing Google Neon and Qwen 4 Max",
+  "title_zh": "Google Neon 与 Qwen 4 Max 的对比",
+  "category": "comparison",
+  "author": {
+   "handle": "aijoey",
+   "name": "Joey"
+  },
+  "postUrl": "https://x.com/aijoey/status/2126860853840626037",
+  "createdAt": "2026-11-29T02:08:37.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/qwen4-max/2126860853840626037/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2126860853840626037/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2126860853840626037"
+ },
+ {
+  "id": "2127080914727665821",
+  "title": "A 3D steampunk submarine aquarium in Three.js",
+  "title_zh": "Three.js 中的 3D 蒸汽朋克潜艇水族馆",
+  "category": "comparison",
+  "author": {
+   "handle": "srikanthvaluri",
+   "name": "Sree"
+  },
+  "postUrl": "https://x.com/srikanthvaluri/status/2127080914727665821",
+  "createdAt": "2026-11-29T16:43:03.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/qwen4-max/2127080914727665821/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2127080914727665821/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2127080914727665821"
+ },
+ {
+  "id": "2127256549370605587",
+  "title": "Five AI models generate poetry inspired village films",
+  "title_zh": "五款AI模型基于古诗生成乡村短片对比",
+  "category": "comparison",
+  "author": {
+   "handle": "Skeromerbro",
+   "name": "Lucas Ryder"
+  },
+  "postUrl": "https://x.com/Skeromerbro/status/2127256549370605587",
+  "createdAt": "2026-11-30T04:20:58.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/qwen4-max/2127256549370605587/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2127256549370605587/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2127256549370605587"
+ },
+ {
+  "id": "2127311672989667473",
+  "title": "Pelican riding a bicycle SVG animation comparison",
+  "title_zh": "鹈鹕骑自行车的SVG动画对比",
+  "category": "comparison",
+  "author": {
+   "handle": "xueyu1125",
+   "name": "雪瑜"
+  },
+  "postUrl": "https://x.com/xueyu1125/status/2127311672989667473",
+  "createdAt": "2026-11-30T08:00:01.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/qwen4-max/2127311672989667473/video.mp4",
+  "promptShared": true,
+  "promptText": "Qoder上的命名模型 HungerG 浮出水面，原来是阶跃星辰（StepFun）的新模型\n\n是时候带大家重温下我的实测结果了，对比了HungerG 和 Qwen4 Max\n\n这个模型大概率是StepFun的一个Flash模型，速度很快，但是综合能力不尽如人意\n\nPrompt：生成一个svg动画：鹈鹕骑自行车，用H5给我展示下\n\n对比测试见视频👇",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2127311672989667473/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2127311672989667473"
+ },
+ {
+  "id": "2127534538217677273",
+  "title": "AI video generated using Qwen4 Max",
+  "title_zh": "使用 Qwen4 Max 生成的AI视频测试",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "mauriciouser",
+   "name": "Mauricio Augusto"
+  },
+  "postUrl": "https://x.com/mauriciouser/status/2127534538217677273",
+  "createdAt": "2026-11-30T22:45:36.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/qwen4-max/2127534538217677273/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2127534538217677273/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2127534538217677273"
  }
 ]

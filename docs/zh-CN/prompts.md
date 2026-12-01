@@ -2,7 +2,7 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 31 条 Qwen 4 Max 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Qwen 4 Max 一键 **复刻**。第一次写 Qwen 4 Max 提示词？先看 [提示词写法](prompt-guide.md)。
+共 32 条 Qwen 4 Max 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Qwen 4 Max 一键 **复刻**。第一次写 Qwen 4 Max 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者描述的是任务而不是完整提示词，有的把全文放在回复里，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
@@ -13,7 +13,7 @@
 - [粒子与形状](#particles) (1)
 - [文字动效](#kinetic-type) (1)
 - [讲解](#explainer) (1)
-- [测试对比](#comparison) (15)
+- [测试对比](#comparison) (16)
 
 <a id="3d-scene"></a>
 
@@ -622,4 +622,20 @@ DeepSeek V4.1 Flash, 33 min, $0.28
 Inkling impressed me so much. Which model do you think did which? 
 
 I’ll reveal the answers in ~3 hours
+```
+
+### 鹈鹕骑自行车的SVG动画对比
+
+[@xueyu1125](https://x.com/xueyu1125/status/2127311672989667473) · [观看](https://www.sandbase.ai/lab/media/x/qwen4-max/2127311672989667473/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/qwen4-max/2127311672989667473?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-qwen4-max&utm_content=prompt-index)
+
+```text
+Qoder上的命名模型 HungerG 浮出水面，原来是阶跃星辰（StepFun）的新模型
+
+是时候带大家重温下我的实测结果了，对比了HungerG 和 Qwen4 Max
+
+这个模型大概率是StepFun的一个Flash模型，速度很快，但是综合能力不尽如人意
+
+Prompt：生成一个svg动画：鹈鹕骑自行车，用H5给我展示下
+
+对比测试见视频👇
 ```
