@@ -655,24 +655,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2121838448940286326"
  },
  {
-  "id": "2121939161812697367",
-  "title": "Pond in an autumn forest with koi fish",
-  "title_zh": "秋日森林中游动锦鲤的池塘",
-  "category": "3d-scene",
-  "author": {
-   "handle": "ItsmeAjayKV",
-   "name": "AJ"
-  },
-  "postUrl": "https://x.com/ItsmeAjayKV/status/2121939161812697367",
-  "createdAt": "2026-11-15T12:11:34.000Z",
-  "durationMs": 98200,
-  "mp4": "https://www.sandbase.ai/lab/media/x/qwen4-max/2121939161812697367/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2121939161812697367/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2121939161812697367"
- },
- {
   "id": "2121947540509831302",
   "title": "Two dragons fighting over a mountain temple",
   "title_zh": "双龙在山间古寺上方激战",
@@ -2532,5 +2514,61 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2127534538217677273/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2127534538217677273"
+ },
+ {
+  "id": "2128403657976905948",
+  "title": "Earth to Statue of Liberty zoom in HTML",
+  "title_zh": "从地球缩放至自由女神像的 HTML 场景",
+  "category": "3d-scene",
+  "author": {
+   "handle": "analogalok",
+   "name": "Alok"
+  },
+  "postUrl": "https://x.com/analogalok/status/2128403657976905948",
+  "createdAt": "2026-12-03T08:19:10.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/minimax-m3-1-flash/2128403657976905948/video.mp4",
+  "promptShared": true,
+  "promptText": "The model is MiniMax M4 (early preview: M78) and I’m 🤯\n\nHuge thanks to @MiniMax_AI for the early access!\n\nI gave MiniMax Agent ONE prompt on default reasoning: build a realistic single HTML Earth to Statue of Liberty zoom.\n\nIt worked autonomously for ~2 hours and 40 minutes straight without me touching the keyboard once:\n\n- Pulled NYC Open Data + OSM footprints and packed 70,441 actual buildings across NYC and the NJ waterfront\n- Spawned a sub-agent to sculpt the statue, saw it stall, killed its own sub-agent, searched the web, found a real 1M-triangle 3D scan, baked AO, and simplified it to 299k triangles\n- Spun up headless Chromium to visually inspect its own frames, caught issues and fixed all of them.\n\n1 prompt. 295+ tool calls. 173 thinking turns. 2 context compactions.\n\nOutput: one single 4.39 MB HTML file.\n\nHuge leap over MiniMax M3.1 Flash and night and day compared to M2.\n\nHonestly, the more I test frontier models on prompts like this, the more I wonder if we’re all just living inside someone’s single HTML file.\n\nputting minimax M4 head to head against the current heavy weights such as the Gemini 4 Neon, Gemini 4 Hydrogen, Step 5, DeepSeek V4.1 Flash 1017, and Qwen 4 Max with one shot html prompts.\n\ndropped the entire prompt in the replies.\n\nWhich one should I run first? Should i include any more models in the arena?",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/minimax-m3-1-flash/2128403657976905948/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2128403657976905948"
+ },
+ {
+  "id": "2128511706733388087",
+  "title": "2D animation of a pelican riding a bicycle",
+  "title_zh": "鹈鹕骑自行车的 2D 动画对比",
+  "category": "comparison",
+  "author": {
+   "handle": "YxzRainy",
+   "name": "兴雨"
+  },
+  "postUrl": "https://x.com/YxzRainy/status/2128511706733388087",
+  "createdAt": "2026-12-03T15:28:31.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/qwen4-max/2128511706733388087/video.mp4",
+  "promptShared": true,
+  "promptText": "同一个提示词：用 SVG 绘制一只鹈鹕骑自行车的 2D 动画\n\nMiniMax M4：6 分 31 秒，不仅速度第一，感觉财富也第一，骑车兜风还带条鱼，一看就是不用上班还财富自由的主👍\n\nQwen4 Max：8 分 29 秒，最惊艳且效果最好的一只鹈鹕，动作、环境、网页 UI 都最完整，踩踏板和摆臂也很自然，骑行姿态最完整，唯一问题就是车把矮了点...\n\nGLM-5.4：13 分 07 秒，自行车极简得有点过头了，人体工学直接省略，鹈鹕还一边通勤一边干饭，中规中矩吧\n\nDeepSeek V4.1 F Max：16 分 57 秒，深度求索了半天搞出来的鹈鹕缺胳膊少腿的，实在有点不忍直视....好在车架结构最完整\n\n总结：\nM4 已经财富自由，Qwen 惊艳全场，\nGLM 骑车干饭，DeepSeek 带伤参赛🤣",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2128511706733388087/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2128511706733388087"
+ },
+ {
+  "id": "2128519524618244489",
+  "title": "MiniMax-M4 and Qwen4-Max one-shot comparison",
+  "title_zh": "MiniMax-M4 与 Qwen4-Max 单次提示对比",
+  "category": "comparison",
+  "author": {
+   "handle": "ItsmeAjayKV",
+   "name": "AJ"
+  },
+  "postUrl": "https://x.com/ItsmeAjayKV/status/2128519524618244489",
+  "createdAt": "2026-12-03T15:59:35.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/qwen4-max/2128519524618244489/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2128519524618244489/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2128519524618244489"
  }
 ]

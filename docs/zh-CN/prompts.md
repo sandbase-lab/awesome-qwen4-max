@@ -2,18 +2,18 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 32 条 Qwen 4 Max 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Qwen 4 Max 一键 **复刻**。第一次写 Qwen 4 Max 提示词？先看 [提示词写法](prompt-guide.md)。
+共 34 条 Qwen 4 Max 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Qwen 4 Max 一键 **复刻**。第一次写 Qwen 4 Max 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者描述的是任务而不是完整提示词，有的把全文放在回复里，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
-- [3D 场景](#3d-scene) (8)
+- [3D 场景](#3d-scene) (9)
 - [动效](#motion-graphics) (2)
 - [游戏](#game) (2)
 - [产品界面](#ui-demo) (1)
 - [粒子与形状](#particles) (1)
 - [文字动效](#kinetic-type) (1)
 - [讲解](#explainer) (1)
-- [测试对比](#comparison) (16)
+- [测试对比](#comparison) (17)
 
 <a id="3d-scene"></a>
 
@@ -198,6 +198,38 @@ Create a very realistic animation of how an electric motor works showing everyth
 have dropped older results with deepseek v4.1 flash, big pickle, qwen 4 max, qwen 3.8 max and gemini 4 hydrogen tests i the replies for comparison.
 
 if you have tested this model, drop your results below.
+```
+
+### 从地球缩放至自由女神像的 HTML 场景
+
+[@analogalok](https://x.com/analogalok/status/2128403657976905948) · [观看](https://www.sandbase.ai/lab/media/x/minimax-m3-1-flash/2128403657976905948/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/qwen4-max/2128403657976905948?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-qwen4-max&utm_content=prompt-index)
+
+```text
+The model is MiniMax M4 (early preview: M78) and I’m 🤯
+
+Huge thanks to @MiniMax_AI for the early access!
+
+I gave MiniMax Agent ONE prompt on default reasoning: build a realistic single HTML Earth to Statue of Liberty zoom.
+
+It worked autonomously for ~2 hours and 40 minutes straight without me touching the keyboard once:
+
+- Pulled NYC Open Data + OSM footprints and packed 70,441 actual buildings across NYC and the NJ waterfront
+- Spawned a sub-agent to sculpt the statue, saw it stall, killed its own sub-agent, searched the web, found a real 1M-triangle 3D scan, baked AO, and simplified it to 299k triangles
+- Spun up headless Chromium to visually inspect its own frames, caught issues and fixed all of them.
+
+1 prompt. 295+ tool calls. 173 thinking turns. 2 context compactions.
+
+Output: one single 4.39 MB HTML file.
+
+Huge leap over MiniMax M3.1 Flash and night and day compared to M2.
+
+Honestly, the more I test frontier models on prompts like this, the more I wonder if we’re all just living inside someone’s single HTML file.
+
+putting minimax M4 head to head against the current heavy weights such as the Gemini 4 Neon, Gemini 4 Hydrogen, Step 5, DeepSeek V4.1 Flash 1017, and Qwen 4 Max with one shot html prompts.
+
+dropped the entire prompt in the replies.
+
+Which one should I run first? Should i include any more models in the arena?
 ```
 
 <a id="motion-graphics"></a>
@@ -638,4 +670,24 @@ Qoder上的命名模型 HungerG 浮出水面，原来是阶跃星辰（StepFun�
 Prompt：生成一个svg动画：鹈鹕骑自行车，用H5给我展示下
 
 对比测试见视频👇
+```
+
+### 鹈鹕骑自行车的 2D 动画对比
+
+[@YxzRainy](https://x.com/YxzRainy/status/2128511706733388087) · [观看](https://www.sandbase.ai/lab/media/x/qwen4-max/2128511706733388087/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/qwen4-max/2128511706733388087?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-qwen4-max&utm_content=prompt-index)
+
+```text
+同一个提示词：用 SVG 绘制一只鹈鹕骑自行车的 2D 动画
+
+MiniMax M4：6 分 31 秒，不仅速度第一，感觉财富也第一，骑车兜风还带条鱼，一看就是不用上班还财富自由的主👍
+
+Qwen4 Max：8 分 29 秒，最惊艳且效果最好的一只鹈鹕，动作、环境、网页 UI 都最完整，踩踏板和摆臂也很自然，骑行姿态最完整，唯一问题就是车把矮了点...
+
+GLM-5.4：13 分 07 秒，自行车极简得有点过头了，人体工学直接省略，鹈鹕还一边通勤一边干饭，中规中矩吧
+
+DeepSeek V4.1 F Max：16 分 57 秒，深度求索了半天搞出来的鹈鹕缺胳膊少腿的，实在有点不忍直视....好在车架结构最完整
+
+总结：
+M4 已经财富自由，Qwen 惊艳全场，
+GLM 骑车干饭，DeepSeek 带伤参赛🤣
 ```
