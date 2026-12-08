@@ -2,18 +2,18 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 34 条 Qwen 4 Max 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Qwen 4 Max 一键 **复刻**。第一次写 Qwen 4 Max 提示词？先看 [提示词写法](prompt-guide.md)。
+共 36 条 Qwen 4 Max 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Qwen 4 Max 一键 **复刻**。第一次写 Qwen 4 Max 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者描述的是任务而不是完整提示词，有的把全文放在回复里，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
 - [3D 场景](#3d-scene) (9)
 - [动效](#motion-graphics) (2)
-- [游戏](#game) (2)
+- [游戏](#game) (3)
 - [产品界面](#ui-demo) (1)
 - [粒子与形状](#particles) (1)
 - [文字动效](#kinetic-type) (1)
 - [讲解](#explainer) (1)
-- [测试对比](#comparison) (17)
+- [测试对比](#comparison) (18)
 
 <a id="3d-scene"></a>
 
@@ -288,6 +288,40 @@ Qwen Code에 Qwen4-Max 연결해놓고 "고양이 마법사가 슬라임 물리�
 
 코딩 몰라도 이젠 아이디어를 말로 설명하면 이 정도는 나오는 듯
 #광고
+```
+
+### 单提示词生成的两款可玩角色扮演游戏
+
+[@nataliexbz](https://x.com/nataliexbz/status/2129665345367760909) · [观看](https://www.sandbase.ai/lab/media/x/qwen4-max/2129665345367760909/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/qwen4-max/2129665345367760909?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-qwen4-max&utm_content=prompt-index)
+
+```text
+anthropic's claude fable 5.2 built a playable baldur's gate 5 from one f**king sentence.
+
+alibaba's qwen4-max got the same sentence and built its own for about 1/9 of the price.
+
+the prompt: "make a AAA-level baldur's gate 5 with realistic graphics and gameplay". one shot each
+
+fable 5.2 (top): torch-lit castle walls, armored knights with glowing eyes, cutscenes with subtitles, a party of 3 and skill checks rolled on a d20
+
+qwen4-max (bottom): a title screen and a story intro about the cult of the absolute, then 2 heroes on bare blue tiles. the characters slide around instead of walking
+
+and qwen's game still plays. turns, initiative, 3d dice, a combat log and MISS popups all work
+
+the 1/9 is the tester's own math on output token prices
+
+try it yourself:
+
+01 / the prompt → paste it as is: "Make a AAA-level Baldur's Gate 5 with realistic graphics and gameplay"
+
+02 / Claude → where fable 5.2 lives: https://claude.ai
+
+03 / Qwen Chat → alibaba's official chat for qwen models: https://chat.qwen.ai
+
+04 / Qwen4-35B-A3B → the small qwen 4 with free weights, runs on one gpu: https://huggingface.co/Qwen/Qwen4-35B-A3B
+
+05 / llama.cpp → runs that small one on your own machine: https://github.com/ggml-org/llama.cpp
+
+watch the last 3 seconds. which one would you play?
 ```
 
 <a id="ui-demo"></a>
@@ -690,4 +724,24 @@ DeepSeek V4.1 F Max：16 分 57 秒，深度求索了半天搞出来的鹈鹕缺
 总结：
 M4 已经财富自由，Qwen 惊艳全场，
 GLM 骑车干饭，DeepSeek 带伤参赛🤣
+```
+
+### 四款大模型生成骑自行车的鹈鹕 SVG 动画
+
+[@ShaneBoLeng](https://x.com/ShaneBoLeng/status/2128859642948440085) · [观看](https://www.sandbase.ai/lab/media/x/m4/2128859642948440085/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/qwen4-max/2128859642948440085?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-qwen4-max&utm_content=prompt-index)
+
+```text
+Same prompt: Create a 2D animation of a pelican riding a bicycle, rendered in SVG.
+
+I tested this using four open-source large language models from China:
+
+MiniMax M4: 6 minutes and 31 seconds. Not only was it the fastest, but the pelican also looks incredibly wealthy—it’s out for a leisurely bike ride with a fish in tow. Clearly, this is a bird that doesn’t need to work and has achieved total financial freedom! 👍
+
+Qwen4 Max: 8 minutes and 29 seconds. This was the most impressive result—the best-executed pelican of the bunch. The animation, environment, and web UI are all highly polished; the pedaling motion and arm movements look natural, and the cycling posture is spot on. The only minor issue is that the handlebars are a bit too low...
+
+GLM-5.4: 13 minutes and 07 seconds. The bicycle is a bit *too* minimalist—ergonomics were completely tossed out the window. The pelican seems to be snacking while "commuting." A decent, middle-of-the-road effort.
+
+DeepSeek V4.1 F Max: 16 minutes and 57 seconds. After a long, deep search, the resulting pelican ended up missing a few limbs—it’s honestly hard to look at... though, to its credit, the bicycle frame structure is the most complete.
+
+What do you all think of these results?
 ```

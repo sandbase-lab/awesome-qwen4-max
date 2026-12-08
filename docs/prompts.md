@@ -2,18 +2,18 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-34 Qwen 4 Max videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Qwen 4 Max on SandBase Lab. New to prompting Qwen 4 Max? Start with the [prompt guide](prompt-guide.md).
+36 Qwen 4 Max videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Qwen 4 Max on SandBase Lab. New to prompting Qwen 4 Max? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt, and some put the full text in a reply: open the post on X to read the thread. Posts keep the creator's language.
 
 - [3D scenes](#3d-scene) (9)
 - [Motion graphics](#motion-graphics) (2)
-- [Games](#game) (2)
+- [Games](#game) (3)
 - [Product UI](#ui-demo) (1)
 - [Particles & shapes](#particles) (1)
 - [Kinetic type](#kinetic-type) (1)
 - [Explainers](#explainer) (1)
-- [Tests & comparisons](#comparison) (17)
+- [Tests & comparisons](#comparison) (18)
 
 <a id="3d-scene"></a>
 
@@ -288,6 +288,40 @@ Qwen Code에 Qwen4-Max 연결해놓고 "고양이 마법사가 슬라임 물리�
 
 코딩 몰라도 이젠 아이디어를 말로 설명하면 이 정도는 나오는 듯
 #광고
+```
+
+### Playable RPG games generated from a single prompt
+
+[@nataliexbz](https://x.com/nataliexbz/status/2129665345367760909) · [Watch](https://www.sandbase.ai/lab/media/x/qwen4-max/2129665345367760909/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/qwen4-max/2129665345367760909?utm_source=github&utm_medium=docs&utm_campaign=awesome-qwen4-max&utm_content=prompt-index)
+
+```text
+anthropic's claude fable 5.2 built a playable baldur's gate 5 from one f**king sentence.
+
+alibaba's qwen4-max got the same sentence and built its own for about 1/9 of the price.
+
+the prompt: "make a AAA-level baldur's gate 5 with realistic graphics and gameplay". one shot each
+
+fable 5.2 (top): torch-lit castle walls, armored knights with glowing eyes, cutscenes with subtitles, a party of 3 and skill checks rolled on a d20
+
+qwen4-max (bottom): a title screen and a story intro about the cult of the absolute, then 2 heroes on bare blue tiles. the characters slide around instead of walking
+
+and qwen's game still plays. turns, initiative, 3d dice, a combat log and MISS popups all work
+
+the 1/9 is the tester's own math on output token prices
+
+try it yourself:
+
+01 / the prompt → paste it as is: "Make a AAA-level Baldur's Gate 5 with realistic graphics and gameplay"
+
+02 / Claude → where fable 5.2 lives: https://claude.ai
+
+03 / Qwen Chat → alibaba's official chat for qwen models: https://chat.qwen.ai
+
+04 / Qwen4-35B-A3B → the small qwen 4 with free weights, runs on one gpu: https://huggingface.co/Qwen/Qwen4-35B-A3B
+
+05 / llama.cpp → runs that small one on your own machine: https://github.com/ggml-org/llama.cpp
+
+watch the last 3 seconds. which one would you play?
 ```
 
 <a id="ui-demo"></a>
@@ -690,4 +724,24 @@ DeepSeek V4.1 F Max：16 分 57 秒，深度求索了半天搞出来的鹈鹕缺
 总结：
 M4 已经财富自由，Qwen 惊艳全场，
 GLM 骑车干饭，DeepSeek 带伤参赛🤣
+```
+
+### Pelican riding a bicycle in SVG animation
+
+[@ShaneBoLeng](https://x.com/ShaneBoLeng/status/2128859642948440085) · [Watch](https://www.sandbase.ai/lab/media/x/m4/2128859642948440085/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/qwen4-max/2128859642948440085?utm_source=github&utm_medium=docs&utm_campaign=awesome-qwen4-max&utm_content=prompt-index)
+
+```text
+Same prompt: Create a 2D animation of a pelican riding a bicycle, rendered in SVG.
+
+I tested this using four open-source large language models from China:
+
+MiniMax M4: 6 minutes and 31 seconds. Not only was it the fastest, but the pelican also looks incredibly wealthy—it’s out for a leisurely bike ride with a fish in tow. Clearly, this is a bird that doesn’t need to work and has achieved total financial freedom! 👍
+
+Qwen4 Max: 8 minutes and 29 seconds. This was the most impressive result—the best-executed pelican of the bunch. The animation, environment, and web UI are all highly polished; the pedaling motion and arm movements look natural, and the cycling posture is spot on. The only minor issue is that the handlebars are a bit too low...
+
+GLM-5.4: 13 minutes and 07 seconds. The bicycle is a bit *too* minimalist—ergonomics were completely tossed out the window. The pelican seems to be snacking while "commuting." A decent, middle-of-the-road effort.
+
+DeepSeek V4.1 F Max: 16 minutes and 57 seconds. After a long, deep search, the resulting pelican ended up missing a few limbs—it’s honestly hard to look at... though, to its credit, the bicycle frame structure is the most complete.
+
+What do you all think of these results?
 ```

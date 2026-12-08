@@ -2554,6 +2554,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2128511706733388087"
  },
  {
+  "id": "2128514897080434842",
+  "title": "Comparison of four Chinese AI models",
+  "title_zh": "四款国产大模型生成效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "AI_Screening",
+   "name": "Pranav Reddy"
+  },
+  "postUrl": "https://x.com/AI_Screening/status/2128514897080434842",
+  "createdAt": "2026-12-03T15:41:12.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/qwen4-max/2128514897080434842/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2128514897080434842/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2128514897080434842"
+ },
+ {
   "id": "2128519524618244489",
   "title": "MiniMax-M4 and Qwen4-Max one-shot comparison",
   "title_zh": "MiniMax-M4 与 Qwen4-Max 单次提示对比",
@@ -2570,5 +2588,169 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2128519524618244489/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2128519524618244489"
+ },
+ {
+  "id": "2128601137607778722",
+  "title": "3D slime mold maze solver simulation",
+  "title_zh": "三维黏菌迷宫求解器模拟演示",
+  "category": "particles",
+  "author": {
+   "handle": "aijoey",
+   "name": "Joey"
+  },
+  "postUrl": "https://x.com/aijoey/status/2128601137607778722",
+  "createdAt": "2026-12-03T21:23:53.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/qwen4-max/2128601137607778722/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2128601137607778722/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2128601137607778722"
+ },
+ {
+  "id": "2128859642948440085",
+  "title": "Pelican riding a bicycle in SVG animation",
+  "title_zh": "四款大模型生成骑自行车的鹈鹕 SVG 动画",
+  "category": "comparison",
+  "author": {
+   "handle": "ShaneBoLeng",
+   "name": "Shane"
+  },
+  "postUrl": "https://x.com/ShaneBoLeng/status/2128859642948440085",
+  "createdAt": "2026-12-04T14:31:05.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2128859642948440085/video.mp4",
+  "promptShared": true,
+  "promptText": "Same prompt: Create a 2D animation of a pelican riding a bicycle, rendered in SVG.\n\nI tested this using four open-source large language models from China:\n\nMiniMax M4: 6 minutes and 31 seconds. Not only was it the fastest, but the pelican also looks incredibly wealthy—it’s out for a leisurely bike ride with a fish in tow. Clearly, this is a bird that doesn’t need to work and has achieved total financial freedom! 👍\n\nQwen4 Max: 8 minutes and 29 seconds. This was the most impressive result—the best-executed pelican of the bunch. The animation, environment, and web UI are all highly polished; the pedaling motion and arm movements look natural, and the cycling posture is spot on. The only minor issue is that the handlebars are a bit too low...\n\nGLM-5.4: 13 minutes and 07 seconds. The bicycle is a bit *too* minimalist—ergonomics were completely tossed out the window. The pelican seems to be snacking while \"commuting.\" A decent, middle-of-the-road effort.\n\nDeepSeek V4.1 F Max: 16 minutes and 57 seconds. After a long, deep search, the resulting pelican ended up missing a few limbs—it’s honestly hard to look at... though, to its credit, the bicycle frame structure is the most complete.\n\nWhat do you all think of these results?",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2128859642948440085/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2128859642948440085"
+ },
+ {
+  "id": "2129249653233156452",
+  "title": "Keygen tune composed in FastTracker II",
+  "title_zh": "在 FastTracker II 中生成的 Keygen 音乐",
+  "category": "ui-demo",
+  "author": {
+   "handle": "JustMicrock",
+   "name": "Microck"
+  },
+  "postUrl": "https://x.com/JustMicrock/status/2129249653233156452",
+  "createdAt": "2026-12-05T16:20:51.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/qwen4-max/2129249653233156452/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2129249653233156452/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2129249653233156452"
+ },
+ {
+  "id": "2129328445385494822",
+  "title": "Local coding benchmark with quantized Qwen4-35B",
+  "title_zh": "量化版 Qwen4-35B 本地运行表现展示",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "Chris_Wozniczek",
+   "name": "Chris W"
+  },
+  "postUrl": "https://x.com/Chris_Wozniczek/status/2129328445385494822",
+  "createdAt": "2026-12-05T21:33:57.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/qwen4-max/2129328445385494822/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2129328445385494822/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2129328445385494822"
+ },
+ {
+  "id": "2129337518428393521",
+  "title": "Four AI models tested on Three.js prompt",
+  "title_zh": "四款大模型同一 Three.js 提示词横评",
+  "category": "comparison",
+  "author": {
+   "handle": "srikanthvaluri",
+   "name": "Sree"
+  },
+  "postUrl": "https://x.com/srikanthvaluri/status/2129337518428393521",
+  "createdAt": "2026-12-05T22:10:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129337518428393521/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2129337518428393521/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2129337518428393521"
+ },
+ {
+  "id": "2129665345367760909",
+  "title": "Playable RPG games generated from a single prompt",
+  "title_zh": "单提示词生成的两款可玩角色扮演游戏",
+  "category": "game",
+  "author": {
+   "handle": "nataliexbz",
+   "name": "natalie"
+  },
+  "postUrl": "https://x.com/nataliexbz/status/2129665345367760909",
+  "createdAt": "2026-12-06T19:52:40.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/qwen4-max/2129665345367760909/video.mp4",
+  "promptShared": true,
+  "promptText": "anthropic's claude fable 5.2 built a playable baldur's gate 5 from one f**king sentence.\n\nalibaba's qwen4-max got the same sentence and built its own for about 1/9 of the price.\n\nthe prompt: \"make a AAA-level baldur's gate 5 with realistic graphics and gameplay\". one shot each\n\nfable 5.2 (top): torch-lit castle walls, armored knights with glowing eyes, cutscenes with subtitles, a party of 3 and skill checks rolled on a d20\n\nqwen4-max (bottom): a title screen and a story intro about the cult of the absolute, then 2 heroes on bare blue tiles. the characters slide around instead of walking\n\nand qwen's game still plays. turns, initiative, 3d dice, a combat log and MISS popups all work\n\nthe 1/9 is the tester's own math on output token prices\n\ntry it yourself:\n\n01 / the prompt → paste it as is: \"Make a AAA-level Baldur's Gate 5 with realistic graphics and gameplay\"\n\n02 / Claude → where fable 5.2 lives: https://claude.ai\n\n03 / Qwen Chat → alibaba's official chat for qwen models: https://chat.qwen.ai\n\n04 / Qwen4-35B-A3B → the small qwen 4 with free weights, runs on one gpu: https://huggingface.co/Qwen/Qwen4-35B-A3B\n\n05 / llama.cpp → runs that small one on your own machine: https://github.com/ggml-org/llama.cpp\n\nwatch the last 3 seconds. which one would you play?",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2129665345367760909/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2129665345367760909"
+ },
+ {
+  "id": "2129841679960281335",
+  "title": "Qwen4-Max vs Opus-5.5 on the same task",
+  "title_zh": "Qwen4-max 与 Opus-5.5 同任务对比",
+  "category": "comparison",
+  "author": {
+   "handle": "BlockInsight214",
+   "name": "王小庄"
+  },
+  "postUrl": "https://x.com/BlockInsight214/status/2129841679960281335",
+  "createdAt": "2026-12-07T07:33:21.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/qwen4-max/2129841679960281335/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2129841679960281335/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2129841679960281335"
+ },
+ {
+  "id": "2129925314939609397",
+  "title": "Visual coding benchmark preview with WebGL2",
+  "title_zh": "纯 WebGL2 视觉代码基准测试预览",
+  "category": "3d-scene",
+  "author": {
+   "handle": "ivanfioravanti",
+   "name": "Ivan Fioravanti"
+  },
+  "postUrl": "https://x.com/ivanfioravanti/status/2129925314939609397",
+  "createdAt": "2026-12-07T13:05:41.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2129925314939609397/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2129925314939609397/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2129925314939609397"
+ },
+ {
+  "id": "2130212678807220509",
+  "title": "Automated bug fixing on a PS5 emulator tracker",
+  "title_zh": "Qwen 自动修复 PS5 模拟器代码缺陷",
+  "category": "ui-demo",
+  "author": {
+   "handle": "TarasOnChain",
+   "name": "Taras | OnChain"
+  },
+  "postUrl": "https://x.com/TarasOnChain/status/2130212678807220509",
+  "createdAt": "2026-12-08T08:07:34.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/qwen4-max/2130212678807220509/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2130212678807220509/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/qwen4-max/2130212678807220509"
  }
 ]
